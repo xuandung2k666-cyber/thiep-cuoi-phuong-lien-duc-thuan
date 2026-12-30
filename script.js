@@ -230,9 +230,9 @@ function initAmbientEffects() {
   });
 
   const isMobile = window.innerWidth < 640;
-  const petalCount = isMobile ? 10 : 16;
-  const heartCount = isMobile ? 4 : 6;
-  const sparkleCount = isMobile ? 12 : 20;
+  const petalCount = isMobile ? 8 : 16;
+  const heartCount = isMobile ? 3 : 6;
+  const sparkleCount = isMobile ? 10 : 20;
 
   const petals = Array.from({ length: petalCount }, () => createPetal(true));
   const hearts = Array.from({ length: heartCount }, () => createHeart(true));
@@ -1110,7 +1110,7 @@ function init3DInteractiveText() {
   }
 
   document.addEventListener('mouseleave', clearAll);
-  window.addEventListener('touchend', clearAll, { passive: true });
+  window.addEventListener('touchend', () => setTimeout(clearAll, 450), { passive: true });
 }
 
 /* ==========================================================================
