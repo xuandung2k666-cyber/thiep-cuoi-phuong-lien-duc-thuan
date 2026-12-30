@@ -106,7 +106,7 @@ function applyWeddingConfig() {
     }
   });
 
-  document.title = `Thiệp Cưới Online — ${WEDDING_CONFIG.groomShort} & ${WEDDING_CONFIG.brideShort}`;
+  document.title = `Thiệp Cưới ${WEDDING_CONFIG.brideShort} - ${WEDDING_CONFIG.groomShort}`;
 
   const encodedQuery = encodeURIComponent(WEDDING_CONFIG.mapsQuery);
   const mapsLink = document.getElementById('google-maps-link');
